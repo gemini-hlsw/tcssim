@@ -1,4 +1,4 @@
-// Copyright (c) 2016-2023 Association of Universities for Research in Astronomy, Inc. (AURA)
+// Copyright (c) 2016-2026 Association of Universities for Research in Astronomy, Inc. (AURA)
 // For license information see LICENSE or https://opensource.org/licenses/BSD-3-Clause
 
 package tcssim.epics
@@ -29,7 +29,7 @@ object MemoryPV {
   trait ToDBRType[T] {
     type Dbr <: DBR
     val dbrType: DBRType
-    def buildDBR(): Dbr with TIME
+    def buildDBR(): Dbr & TIME
     def toEpicsVal(v:      Array[T]): Dbr
     def fromEpicsValue(v:  Dbr): Array[T]
     def extractOption(dbr: DBR): Option[Array[T]]

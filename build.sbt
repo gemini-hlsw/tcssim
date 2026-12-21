@@ -4,7 +4,7 @@ version := "0.1.0-SNAPSHOT"
 
 name := "tcssim"
 
-scalaVersion := "3.8.1"
+ThisBuild / lucumaSlackNotifyBranch := "develop"
 
 lazy val epics = project
   .in(file("./modules/epics"))
