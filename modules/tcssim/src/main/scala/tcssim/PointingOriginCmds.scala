@@ -1,4 +1,4 @@
-// Copyright (c) 2016-2023 Association of Universities for Research in Astronomy, Inc. (AURA)
+// Copyright (c) 2016-2026 Association of Universities for Research in Astronomy, Inc. (AURA)
 // For license information see LICENSE or https://opensource.org/licenses/BSD-3-Clause
 
 package tcssim
@@ -17,7 +17,7 @@ trait PointingOriginCmds[F[_]] {
 
 object PointingOriginCmds {
 
-  case class PointingOriginCmdsImpl[F[_]: Monad](
+  case class PointingOriginCmdsImpl[F[_]](
     instrumentOriginA: CadRecord2[F],
     instrumentOriginB: CadRecord2[F],
     instrumentOriginC: CadRecord2[F]

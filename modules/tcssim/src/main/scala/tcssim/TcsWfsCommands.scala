@@ -1,11 +1,10 @@
-// Copyright (c) 2016-2023 Association of Universities for Research in Astronomy, Inc. (AURA)
+// Copyright (c) 2016-2026 Association of Universities for Research in Astronomy, Inc. (AURA)
 // For license information see LICENSE or https://opensource.org/licenses/BSD-3-Clause
 
 package tcssim
 
 import cats.Monad
 import cats.effect.Resource
-import cats.syntax.all.*
 import tcssim.epics.EpicsServer
 
 import TcsWfsCommands.BaseWfsCommands
@@ -40,7 +39,7 @@ object TcsWfsCommands {
     val cads: List[CadRecord[F]] = List(observe, stop, signalProc, dark, closedLoop)
   }
 
-  private case class TcsWfsCommandsImpl[F[_]: Monad](
+  private case class TcsWfsCommandsImpl[F[_]](
     pwfs1: BaseWfsCommands[F],
     pwfs2: BaseWfsCommands[F],
     oiwfs: BaseWfsCommands[F]
