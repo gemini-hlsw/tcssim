@@ -5,14 +5,14 @@ object Settings {
 
   object LibraryVersion {
     // Scala libraries
-    lazy val catsEffect = "3.6.4"
+    lazy val catsEffect = "3.7.1"
     lazy val cats       = "2.13.0"
     lazy val mouse      = "1.4.0"
     lazy val fs2        = "3.16.0"
     lazy val kittens    = "3.5.0"
 
     lazy val munit           = "1.3.7"
-    lazy val munitCatsEffect = "2.2.0"
+    lazy val munitCatsEffect = "2.2.1"
     lazy val munitDiscipline = "2.0.0"
 
     // EPICS Libraries
@@ -21,9 +21,9 @@ object Settings {
     // Lucuma
     lazy val lucumaCore = "0.306.0"
 
-    val slf4j    = "2.0.19"
+    val slf4j    = "2.0.20"
     val log4s    = "1.10.0"
-    val log4cats = "2.7.0"
+    val log4cats = "2.8.0"
     val logback  = "1.6.10"
     val janino   = "3.1.12"
   }
