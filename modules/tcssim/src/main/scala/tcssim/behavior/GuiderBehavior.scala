@@ -1,4 +1,4 @@
-// Copyright (c) 2016-2023 Association of Universities for Research in Astronomy, Inc. (AURA)
+// Copyright (c) 2016-2026 Association of Universities for Research in Astronomy, Inc. (AURA)
 // For license information see LICENSE or https://opensource.org/licenses/BSD-3-Clause
 
 package tcssim.behavior
@@ -20,7 +20,9 @@ import tcssim.TcsEpicsDB
 import tcssim.TcsWfsCommands
 import tcssim.epics.MemoryPV1
 
-import concurrent.duration.{Duration, DurationInt, SECONDS}
+import concurrent.duration.Duration
+import concurrent.duration.DurationInt
+import concurrent.duration.SECONDS
 
 object GuiderBehavior {
   def build[F[_]: Monad: Parallel: Temporal: Async](
