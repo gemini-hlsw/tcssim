@@ -1,4 +1,4 @@
-// Copyright (c) 2016-2023 Association of Universities for Research in Astronomy, Inc. (AURA)
+// Copyright (c) 2016-2026 Association of Universities for Research in Astronomy, Inc. (AURA)
 // For license information see LICENSE or https://opensource.org/licenses/BSD-3-Clause
 
 package tcssim.behavior
@@ -6,8 +6,10 @@ package tcssim.behavior
 import cats.Monad
 import tcssim.TcsEpicsDB
 
+import scala.annotation.unused
+
 object FollowsBehavior {
-  def build[F[_]: Monad](db: TcsEpicsDB[F]): Behavior[F] = new Behavior[F] {
+  def build[F[_]: Monad](@unused db: TcsEpicsDB[F]): Behavior[F] = new Behavior[F] {
 
     override def process: F[Unit] = Monad[F].unit
     //    for {
