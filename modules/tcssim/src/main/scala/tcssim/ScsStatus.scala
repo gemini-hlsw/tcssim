@@ -1,4 +1,4 @@
-// Copyright (c) 2016-2023 Association of Universities for Research in Astronomy, Inc. (AURA)
+// Copyright (c) 2016-2026 Association of Universities for Research in Astronomy, Inc. (AURA)
 // For license information see LICENSE or https://opensource.org/licenses/BSD-3-Clause
 
 package tcssim
@@ -24,7 +24,7 @@ object ScsStatus {
     ceBa <- server.createPV1[String](s"${top}CentralBafflePos.VAL", "Open")
     dpBa <- server.createPV1[String](s"${top}DeployBafflePos.VAL", "Visible")
   } yield new ScsStatus[F] {
-    export base.*
+    export base.{followS, health}
     override val centralBaffle: MemoryPV1[F, String]    = ceBa
     override val deployableBaffle: MemoryPV1[F, String] = dpBa
   }
