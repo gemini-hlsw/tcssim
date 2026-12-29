@@ -5,7 +5,7 @@ object Settings {
 
   object LibraryVersion {
     // Scala libraries
-    lazy val catsEffect = "3.7.1"
+    lazy val catsEffect = "3.7.2"
     lazy val cats       = "2.13.0"
     lazy val mouse      = "1.4.0"
     lazy val fs2        = "3.16.0"
